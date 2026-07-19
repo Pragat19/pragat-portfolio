@@ -1,0 +1,49 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-base: #f8fafc;
+    --bg-surface: #ffffff;
+    --color-accent: #0ea5e9; /* Cyan / Light Blue */
+    --color-accent-hover: #0284c7;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --color-border: #e2e8f0;
+    --grad-start: #e0f2fe;
+    --grad-end: #f8fafc;
+  }
+
+  .dark {
+    --bg-base: #020617; /* Deep Navy */
+    --bg-surface: #0f172a;
+    --color-accent: #0ea5e9; /* Neon Cyan */
+    --color-accent-hover: #38bdf8;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --color-border: rgba(255, 255, 255, 0.08);
+    --grad-start: #1e1b4b; /* Subtle purple hint */
+    --grad-end: #020617;
+  }
+}
+
+body {
+  @apply bg-background text-textPrimary font-sans antialiased overflow-x-hidden transition-colors duration-300;
+}
+
+/* Custom scrollbar for better look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--text-secondary); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent); 
+}
