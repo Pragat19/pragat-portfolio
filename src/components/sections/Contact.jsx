@@ -105,6 +105,7 @@ export default function Contact() {
               name={contact.formFields[3].name}
               placeholder={contact.formFields[3].placeholder} 
               className="bg-background/80 backdrop-blur-md px-6 py-4 rounded-xl border border-border/50 focus:border-accent focus:ring-2 focus:ring-accent/30 outline-none w-full text-sm font-medium text-textPrimary placeholder:text-textSecondary/70 transition-all shadow-sm"
+              onInput={(e) => { e.target.value = e.target.value.replace(/[^0-9]/g, ''); }}
             />
           </div>
           <div className="mb-8 relative z-10">

@@ -93,6 +93,7 @@ export default function Projects() {
                   ))}
                 </div>
                 
+                {/* 
                 <div className="flex space-x-3">
                   <a href="#" className="flex-1 text-center py-2.5 rounded-xl border border-border/80 bg-surface/50 text-sm font-bold text-textPrimary hover:bg-background transition-colors flex items-center justify-center shadow-sm">
                     <svg className="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
@@ -103,6 +104,7 @@ export default function Projects() {
                     Demo
                   </a>
                 </div>
+                */}
               </div>
             </motion.div>
           ))}
