@@ -22,7 +22,10 @@ export default function Navbar() {
     <header className="site-header">
       <nav className="site-nav" aria-label="Main navigation">
         <Link to="/" className="site-brand" onClick={() => setMenuOpen(false)}>
-          <span className="brand-mark">PP</span><span>Pragat Patel</span>
+          <span className="brand-mark">
+            <img src="/pragat_3d_avatar_transparent.png" alt="" aria-hidden="true" />
+          </span>
+          <span>Pragat Patel</span>
         </Link>
         <div className="desktop-links">
           {links.map(([label, id]) => <a key={id} href={`/#${id}`}>{label}</a>)}

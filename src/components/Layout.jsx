@@ -5,7 +5,20 @@ import Footer from './Footer';
 
 export default function Layout({ children }) {
   const main = useRef(null);
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
+
+  useLayoutEffect(() => {
+    if (hash) {
+      let id = hash.slice(1);
+      try { id = decodeURIComponent(id); } catch { /* Keep the original fragment. */ }
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: 'instant' });
+        return;
+      }
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }, [pathname, hash]);
 
   useLayoutEffect(() => {
     if (!main.current || !('IntersectionObserver' in window)) return;
