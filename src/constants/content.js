@@ -5,7 +5,7 @@ export const content = {
   hero: {
     greeting: "Hi, I'm",
     name: "Pragat Patel", 
-    description: "I am a passionate Full-Stack and Mobile App Developer specializing in building scalable web applications and intuitive cross-platform mobile experiences. With expertise in Laravel, Flutter, and modern frontend technologies, I bring ideas to life through clean code and robust architecture.",
+    description: "I build web and mobile applications with Laravel, Flutter, and React. My work spans backend APIs, responsive interfaces, and cross-platform mobile features.",
     buttons: {
       primary: "Download CV",
       secondary: "Contact Me"
@@ -18,7 +18,7 @@ export const content = {
   },
   about: {
     title: "About Me",
-    description: "I specialize in bridging the gap between complex real-world problems and elegant digital solutions. By leveraging modern technologies and a user-centric approach, I design and develop applications that are not only highly functional but also drive tangible business impact. Whether it's streamlining business processes, designing robust databases, or crafting engaging mobile experiences, my goal is to deliver excellence and innovation in every line of code.",
+    description: "I’m a full stack developer with experience building business applications and mobile products. I focus on reliable APIs, maintainable database design, and interfaces that make everyday tasks easier.",
     stats: [
       { value: "3", label: "Education" },
       { value: "2+", label: "Years Experience" },
@@ -27,7 +27,7 @@ export const content = {
   },
   skills: {
     title: "My Skills",
-    subtitle: "Technologies and tools I work with to create amazing web experiences",
+    subtitle: "Technologies and tools I use across web and mobile development.",
     items: [
       { name: "laravel", icon: SiLaravel, proficiency: "90%", color: "text-red-500", barColor: "bg-red-500" },
       { name: "React", icon: SiReact, proficiency: "85%", color: "text-blue-500", barColor: "bg-blue-500" },
@@ -41,8 +41,17 @@ export const content = {
   },
   projects: {
     title: "My Projects",
-    subtitle: "A showcase of my recent work",
+    subtitle: "Web and mobile applications from professional and personal work.",
     items: [
+      {
+        title: 'GECPL ERP System',
+        desc: 'An ERP platform for GEC Palanpur that digitizes college paperwork and manages student records. Contributed to the React frontend, Laravel APIs, and SQL data operations.',
+        tags: ['React JS', 'Laravel', 'SQL', 'Hostinger'],
+        imgSrc: '/gecpl-erp-hero.jpg',
+        previewType: 'website',
+        projectUrl: 'https://erp.gecpalanpur.com',
+        isProfessional: true
+      },
       {
         title: 'Society Konnect',
         desc: 'Designed and implemented RESTful APIs for flutter application. Implemented authentication, authorization, role-based access control, notification service, with multi-tenant database structure using Laravel.',
@@ -80,7 +89,7 @@ export const content = {
       {
         title: 'RK Auto Consult',
         desc: 'A business app for automobile consultancy services with integrated backend and data management.',
-        tags: ['Mobile App', 'Backend', 'Business'],
+        tags: ['Flutter', 'Mobile App', 'Backend', 'Business'],
         imgSrc: '/rkauto_app.png'
       },
       {
@@ -108,15 +117,23 @@ export const content = {
     items: [
       {
         title: "Full Stack Developer",
-        company: "Oceanbit Solution Pvt. Ltd.",
-        duration: "2024 - Present",
+        company: "Reliable Solution",
+        duration: "Nov 2026 - Present",
         points: [
-          "Developed and maintained scalable web applications using Laravel and MySQL.",
-          "Designed and implemented RESTful APIs for ERP Systems, and business automation systems.",
-          "Implemented authentication, authorization, role-based access control, and multi-tenant system.",
-          "Worked with ReactJS and Flutter teams to integrate backend services.",
-          "Optimized database structures, queries, and application performance.",
-          "Used Git for version control and collaborative development."
+          "Develop full-stack features for web and mobile applications.",
+          "Build Flutter screens and connect them to backend services.",
+          "Create Laravel APIs and manage application data."
+        ]
+      },
+      {
+        title: "Full Stack Developer",
+        company: "Oceanbit Solution Pvt. Ltd.",
+        duration: "Jan 2024 - Oct 2026",
+        points: [
+          "Developed full-stack applications for business and ERP systems.",
+          "Worked on Flutter mobile features and API integration.",
+          "Built Laravel APIs with MySQL and access controls.",
+          "Developed responsive interfaces using React JS."
         ]
       },
       {
